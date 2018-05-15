@@ -21,7 +21,7 @@ Welcome to the final-project wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+[to create an app that allows the user to input random ingredients they have in their pantry and the app will show results for recipes that contain those ingredients]
 
 #### Audience
 [who is this app targeting?]
