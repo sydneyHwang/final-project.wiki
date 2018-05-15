@@ -33,18 +33,17 @@ Welcome to the final-project wiki!
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
-home screen or opening screen
-screen with recipes that are saved?
-search bar to input ingredients
+ * home/menu
+ * search bar
+ * saved recipes (if time)
 
 #### External services
 * [list which APIs or external services will your app use?]
-API for food recipes
+API for food recipes with ingredients and instructions
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  *
 * View Controllers
   * [list all view controllers you will need]
 * Other Classes
@@ -62,18 +61,15 @@ API for food recipes
 
 #### Week 1
 _planning your app_
-* [goals for the week]
-figure out how to access the food API data,
-start adding the data into recipes
+* figure out how to access the food API data
+* start putting the data into recipes
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
-finish adding data from API into recipes
+* finish adding data from API into recipes
 
 #### Week 3
-* [goals for the week]
-figure out how to use the search bar and display the search results
+* figure out how to use the search bar and display the search results
 
 
 [Back to top ^](#)
