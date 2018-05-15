@@ -24,7 +24,7 @@ Welcome to the final-project wiki!
 [to create an app that allows the user to input random ingredients they have in their pantry and the app will show results for recipes that contain those ingredients]
 
 #### Audience
-[who is this app targeting?]
+[this app targets people who don't have time or money to start an entire meal for dinner]
 
 #### Experience
 [how will your users interact with this app?]
@@ -37,9 +37,13 @@ Welcome to the final-project wiki!
 
 #### Screens
 * [list the different screens used in the app]
+home screen or opening screen
+screen with recipes that are saved?
+search bar to input ingredients
 
 #### External services
 * [list which APIs or external services will your app use?]
+API for food recipes
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -62,23 +66,17 @@ Welcome to the final-project wiki!
 #### Week 1
 _planning your app_
 * [goals for the week]
+figure out how to access the food API data,
+start adding the data into recipes
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
+finish adding data from API into recipes
 
 #### Week 3
 * [goals for the week]
+figure out how to use the search bar and display the search results
 
-#### Week 4
-* [goals for the week, should be finishing all core features]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 [Back to top ^](#)
