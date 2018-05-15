@@ -1,4 +1,4 @@
-Welcome to the final-project wiki!
+# Welcome to the final-project wiki!
 ## Table of Contents
   * [App Design](#app-design)
     * [Objective](#objective)
