@@ -18,13 +18,13 @@
 ### App Design
 
 #### Objective
-[to create an app that allows the user to input random ingredients they have in their pantry and the app will show results for recipes that contain those ingredients]
+[to create an app that allows the user to input scroll through a list of possible recipes, and click on the ones they find interesting]
 
 #### Audience
-[this app targets people who don't have time or money to start an entire meal for dinner]
+[this app targets people who are interested in cooking]
 
 #### Experience
-[how will your users interact with this app?]
+[they will be able to scroll through recipes and find out more about the ones they like]
 
 [Back to top ^](#)
 
@@ -34,20 +34,23 @@
 
 #### Screens
  * home/menu
- * search bar
- * saved recipes (if time)
+ * about page
+ * screen that allows the user to go through recipes
+ * screen that displays the ingredients/steps
 
 #### External services
 * [list which APIs or external services will your app use?]
-API for food recipes with ingredients and instructions
+
 
 #### Views, View Controllers, and other Classes
 * Views
   *
 * View Controllers
-  * [list all view controllers you will need]
+  * mainMenuViewController
+  * ingredientsViewController
+  * instructionsViewController
 * Other Classes
-  * [list any other classes you will need]
+  * 
 
 #### Data models
 * [list all Firebase data models your app will need]
@@ -69,7 +72,6 @@ _finishing a usable build_
 * finish adding data from API into recipes
 
 #### Week 3
-* figure out how to use the search bar and display the search results
-
+* add additional functionality, such as buttons
 
 [Back to top ^](#)
